@@ -1,0 +1,27 @@
+{
+  "corpus": "youtube",
+  "doc_id": "krdrkl38nRw",
+  "title": "How to Reorg After AI Changes Everything | Block's Owen Jennings on the a16z Show",
+  "channel": "a16z",
+  "channel_id": "UC9cn0TuPq4dnbTY-CBsm8XA",
+  "source_url": "https://youtu.be/krdrkl38nRw",
+  "fetched_at": "2026-05-06",
+  "published_at": "2026-04-01",
+  "duration_seconds": 1636,
+  "subs_kind": "auto",
+  "subs_lang": "en-orig",
+  "topic_tag": "ai-strategy",
+  "license": "YouTube ToS — educational use; transcript indexed for search and deep-link citation only.",
+  "files": [
+    {
+      "path": "subs.en-orig.vtt",
+      "sha256": "21685e7de00a53b9f11122f6f4a96a8469f28ce69188bd5cc0226604207a4593",
+      "bytes": 268575
+    },
+    {
+      "path": "info.json",
+      "sha256": "b5dedb0042391d83ea49d1cbd79034b36645ac8bffea88a649a31c4e2d0b8f15",
+      "bytes": 544361
+    }
+  ]
+}

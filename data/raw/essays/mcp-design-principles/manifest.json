@@ -1,0 +1,20 @@
+{
+  "corpus": "essays",
+  "doc_id": "mcp-design-principles",
+  "title": "Model Context Protocol — Design Principles",
+  "author": "MCP project",
+  "publisher": "Model Context Protocol",
+  "category": "agent_spec",
+  "source_url": "https://modelcontextprotocol.io/community/design-principles",
+  "fetched_at": "2026-05-06",
+  "published_at": "2024-11",
+  "kind": "markdown",
+  "license": "Public web; quote with attribution + link.",
+  "files": [
+    {
+      "path": "page.md",
+      "sha256": "fd88f54d8ac8159393d3a90a36b7400c2d3b35b78dff0e9ccb64f5a027021876",
+      "bytes": 4031
+    }
+  ]
+}

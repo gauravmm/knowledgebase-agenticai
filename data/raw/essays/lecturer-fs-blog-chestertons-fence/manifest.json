@@ -1,0 +1,20 @@
+{
+  "corpus": "essays",
+  "doc_id": "lecturer-fs-blog-chestertons-fence",
+  "title": "Chesterton's Fence",
+  "author": "Farnham Street",
+  "publisher": "Farnham Street",
+  "category": "lecturer_reading_list",
+  "source_url": "https://fs.blog/chestertons-fence/",
+  "fetched_at": "2026-05-06",
+  "published_at": null,
+  "kind": "html",
+  "license": "Public web; quote with attribution + link.",
+  "files": [
+    {
+      "path": "page.html",
+      "sha256": "b70a1f8a0ace7976e3ba83871af2f683de28b5351064f71520e6f15a1acf17e4",
+      "bytes": 107199
+    }
+  ]
+}

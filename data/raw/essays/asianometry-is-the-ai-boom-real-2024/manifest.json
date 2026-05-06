@@ -1,0 +1,20 @@
+{
+  "corpus": "essays",
+  "doc_id": "asianometry-is-the-ai-boom-real-2024",
+  "title": "Is the AI Boom Real?",
+  "author": "Jon Y",
+  "publisher": "Asianometry",
+  "category": "vc",
+  "source_url": "https://www.asianometry.com/p/is-the-ai-boom-real",
+  "fetched_at": "2026-05-06",
+  "published_at": "2024-03",
+  "kind": "html",
+  "license": "Public web; quote with attribution + link.",
+  "files": [
+    {
+      "path": "page.html",
+      "sha256": "df9da2671c48ff02086a6a5f03fdc46be6cf5be294ee3fcd2f90aa58ec163c50",
+      "bytes": 151084
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "corpus": "essays",
+  "doc_id": "anthropic-economic-index-2026-01",
+  "title": "Anthropic Economic Index — January 2026 report",
+  "author": "Anthropic Economic Research",
+  "publisher": "Anthropic",
+  "category": "vendor_research",
+  "source_url": "https://www.anthropic.com/research/anthropic-economic-index-january-2026-report",
+  "fetched_at": "2026-05-06",
+  "published_at": "2026-01",
+  "kind": "html",
+  "license": "Public web; quote with attribution + link.",
+  "files": [
+    {
+      "path": "page.html",
+      "sha256": "d53ab81d3e13b62f31dbcffbe6ea1405490968aef1b2f46fd33ea373227a8686",
+      "bytes": 435240
+    }
+  ]
+}

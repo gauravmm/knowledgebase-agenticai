@@ -1,0 +1,20 @@
+{
+  "corpus": "essays",
+  "doc_id": "lecturer-ribbonfarm-gervais-principle",
+  "title": "The Gervais Principle, Or The Office According to The Office",
+  "author": "Venkatesh Rao",
+  "publisher": "ribbonfarm",
+  "category": "lecturer_reading_list",
+  "source_url": "https://www.ribbonfarm.com/2009/10/07/the-gervais-principle-or-the-office-according-to-the-office/",
+  "fetched_at": "2026-05-06",
+  "published_at": "2009-10",
+  "kind": "html",
+  "license": "Public web; quote with attribution + link.",
+  "files": [
+    {
+      "path": "page.html",
+      "sha256": "126e5d36b03f69e736ede70fdaf97b62109bb5314bb9494ac70b312ba84b760b",
+      "bytes": 183155
+    }
+  ]
+}

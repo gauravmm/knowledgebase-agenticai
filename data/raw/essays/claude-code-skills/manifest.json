@@ -1,0 +1,20 @@
+{
+  "corpus": "essays",
+  "doc_id": "claude-code-skills",
+  "title": "Claude Code — Skills",
+  "author": "Anthropic",
+  "publisher": "Anthropic",
+  "category": "agent_spec",
+  "source_url": "https://docs.claude.com/en/docs/claude-code/skills",
+  "fetched_at": "2026-05-06",
+  "published_at": "2025-09",
+  "kind": "markdown",
+  "license": "Public web; quote with attribution + link.",
+  "files": [
+    {
+      "path": "page.md",
+      "sha256": "4148e94c183da66bca1254269823019543f6883dd97098983f9b9d4e1d3c7e58",
+      "bytes": 44967
+    }
+  ]
+}

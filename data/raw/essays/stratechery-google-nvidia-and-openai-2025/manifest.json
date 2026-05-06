@@ -1,0 +1,20 @@
+{
+  "corpus": "essays",
+  "doc_id": "stratechery-google-nvidia-and-openai-2025",
+  "title": "Google, Nvidia, and OpenAI",
+  "author": "Ben Thompson",
+  "publisher": "Stratechery",
+  "category": "stratechery",
+  "source_url": "https://stratechery.com/2025/google-nvidia-and-openai/",
+  "fetched_at": "2026-05-06",
+  "published_at": "2025-12",
+  "kind": "html",
+  "license": "Subscriber-archive (free Weekly Articles only); quote with attribution + link, do not redistribute the body text.",
+  "files": [
+    {
+      "path": "page.html",
+      "sha256": "48ab17d60ab298cbba135f8311dd060758c9a8d160f55a366127f89118d9be47",
+      "bytes": 315508
+    }
+  ]
+}

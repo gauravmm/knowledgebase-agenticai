@@ -1,0 +1,27 @@
+{
+  "corpus": "youtube",
+  "doc_id": "OYQg7WjqlQo",
+  "title": "What Actually Makes AI Work: The Hidden Role of Materials | Catherine Li, MBA ’26",
+  "channel": "Stanford Graduate School of Business",
+  "channel_id": "UCGwuxdEeCf0TIA2RbPOj-8g",
+  "source_url": "https://youtu.be/OYQg7WjqlQo",
+  "fetched_at": "2026-05-06",
+  "published_at": "2026-04-03",
+  "duration_seconds": 621,
+  "subs_kind": "manual",
+  "subs_lang": "en",
+  "topic_tag": "economics",
+  "license": "YouTube ToS — educational use; transcript indexed for search and deep-link citation only.",
+  "files": [
+    {
+      "path": "subs.en.vtt",
+      "sha256": "33bb54403188397d2d5f74f7980c56bfde94f3582c15ca20bda65c1ec2437dcd",
+      "bytes": 12906
+    },
+    {
+      "path": "info.json",
+      "sha256": "3c7c2a0f1fb2d3f25c7d319131daf2f13229417732b3aec59fe77bf2c7b22ab1",
+      "bytes": 559909
+    }
+  ]
+}

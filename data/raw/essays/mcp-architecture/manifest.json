@@ -1,0 +1,20 @@
+{
+  "corpus": "essays",
+  "doc_id": "mcp-architecture",
+  "title": "Model Context Protocol — Architecture overview",
+  "author": "MCP project",
+  "publisher": "Model Context Protocol",
+  "category": "agent_spec",
+  "source_url": "https://modelcontextprotocol.io/docs/learn/architecture",
+  "fetched_at": "2026-05-06",
+  "published_at": "2024-11",
+  "kind": "markdown",
+  "license": "Public web; quote with attribution + link.",
+  "files": [
+    {
+      "path": "page.md",
+      "sha256": "e0479803a8de8962c89f779b4ca221e5c08f19ed78831c3ab48f54cd2fc7022c",
+      "bytes": 25791
+    }
+  ]
+}

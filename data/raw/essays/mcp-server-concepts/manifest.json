@@ -1,0 +1,20 @@
+{
+  "corpus": "essays",
+  "doc_id": "mcp-server-concepts",
+  "title": "Model Context Protocol — Understanding MCP servers",
+  "author": "MCP project",
+  "publisher": "Model Context Protocol",
+  "category": "agent_spec",
+  "source_url": "https://modelcontextprotocol.io/docs/learn/server-concepts",
+  "fetched_at": "2026-05-06",
+  "published_at": "2024-11",
+  "kind": "markdown",
+  "license": "Public web; quote with attribution + link.",
+  "files": [
+    {
+      "path": "page.md",
+      "sha256": "b92012b6296794870047b463fb815b8966d0d8329bdfee90fb1203fe7164bcbb",
+      "bytes": 14385
+    }
+  ]
+}

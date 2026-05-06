@@ -1,0 +1,27 @@
+{
+  "corpus": "youtube",
+  "doc_id": "dvVbA9OcBqs",
+  "title": "Box CEO on AI Agents & Why Enterprise Can't Keep Up | a16z",
+  "channel": "a16z",
+  "channel_id": "UC9cn0TuPq4dnbTY-CBsm8XA",
+  "source_url": "https://youtu.be/dvVbA9OcBqs",
+  "fetched_at": "2026-05-06",
+  "published_at": "2026-04-28",
+  "duration_seconds": 3503,
+  "subs_kind": "auto",
+  "subs_lang": "en-orig",
+  "topic_tag": "product",
+  "license": "YouTube ToS — educational use; transcript indexed for search and deep-link citation only.",
+  "files": [
+    {
+      "path": "subs.en-orig.vtt",
+      "sha256": "039538be27206caaf413f6d76a070998a0ed88c38ad73e7a22b4142a617201a2",
+      "bytes": 604165
+    },
+    {
+      "path": "info.json",
+      "sha256": "31ffbffe0a9448fb5508cc1f86099399ea6e0e4d4282808556520bd7c0a3dcf3",
+      "bytes": 556497
+    }
+  ]
+}

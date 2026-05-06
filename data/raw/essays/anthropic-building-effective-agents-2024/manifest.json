@@ -1,0 +1,20 @@
+{
+  "corpus": "essays",
+  "doc_id": "anthropic-building-effective-agents-2024",
+  "title": "Building Effective Agents",
+  "author": "Erik Schluntz, Barry Zhang",
+  "publisher": "Anthropic",
+  "category": "vendor_research",
+  "source_url": "https://www.anthropic.com/research/building-effective-agents",
+  "fetched_at": "2026-05-06",
+  "published_at": "2024-12",
+  "kind": "html",
+  "license": "Public web; quote with attribution + link.",
+  "files": [
+    {
+      "path": "page.html",
+      "sha256": "051104e9c107e3c13f8b0ff72bc7507a5e84a5f3693b5a717201a041163860c6",
+      "bytes": 177928
+    }
+  ]
+}

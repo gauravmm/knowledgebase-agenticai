@@ -1,0 +1,20 @@
+{
+  "corpus": "essays",
+  "doc_id": "sequoia-ais-600b-question-2024",
+  "title": "AI's $600B Question",
+  "author": "David Cahn",
+  "publisher": "Sequoia Capital",
+  "category": "vc",
+  "source_url": "https://www.sequoiacap.com/article/ais-600b-question/",
+  "fetched_at": "2026-05-06",
+  "published_at": "2024-06",
+  "kind": "html",
+  "license": "Public web; quote with attribution + link.",
+  "files": [
+    {
+      "path": "page.html",
+      "sha256": "a87766abebe8c0ac7256972cc6c8352e2761a453546684e934e97ed5cbae2891",
+      "bytes": 81422
+    }
+  ]
+}

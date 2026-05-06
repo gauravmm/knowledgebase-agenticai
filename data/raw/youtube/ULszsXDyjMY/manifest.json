@@ -1,0 +1,27 @@
+{
+  "corpus": "youtube",
+  "doc_id": "ULszsXDyjMY",
+  "title": "How AI Agents Will Transform in 2026 (a16z Big Ideas)",
+  "channel": "a16z",
+  "channel_id": "UC9cn0TuPq4dnbTY-CBsm8XA",
+  "source_url": "https://youtu.be/ULszsXDyjMY",
+  "fetched_at": "2026-05-06",
+  "published_at": "2025-12-22",
+  "duration_seconds": 813,
+  "subs_kind": "auto",
+  "subs_lang": "en-orig",
+  "topic_tag": "ai-strategy",
+  "license": "YouTube ToS — educational use; transcript indexed for search and deep-link citation only.",
+  "files": [
+    {
+      "path": "subs.en-orig.vtt",
+      "sha256": "cdb1b091f549aa5f075d4d1fa7ed2e3ed5ecb93df1840093916bc713f84c7ec5",
+      "bytes": 132996
+    },
+    {
+      "path": "info.json",
+      "sha256": "1ae16525c89856565ad2d12497527b394db80524a620a26b2b3050de868e1c80",
+      "bytes": 568897
+    }
+  ]
+}

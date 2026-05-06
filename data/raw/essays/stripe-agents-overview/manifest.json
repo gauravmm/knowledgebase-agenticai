@@ -1,0 +1,20 @@
+{
+  "corpus": "essays",
+  "doc_id": "stripe-agents-overview",
+  "title": "Stripe — Add Stripe to your agentic workflows",
+  "author": "Stripe",
+  "publisher": "Stripe",
+  "category": "agent_spec",
+  "source_url": "https://docs.stripe.com/agents",
+  "fetched_at": "2026-05-06",
+  "published_at": "2024-11",
+  "kind": "markdown",
+  "license": "Public web; quote with attribution + link.",
+  "files": [
+    {
+      "path": "page.md",
+      "sha256": "8380c318a8d84906d652af588c017bb3f44cf30960ae8f9c0058ebc10c841b97",
+      "bytes": 5325
+    }
+  ]
+}

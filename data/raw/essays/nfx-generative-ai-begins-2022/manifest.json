@@ -1,0 +1,20 @@
+{
+  "corpus": "essays",
+  "doc_id": "nfx-generative-ai-begins-2022",
+  "title": "Generative AI Begins",
+  "author": "James Currier",
+  "publisher": "NFX",
+  "category": "vc",
+  "source_url": "https://www.nfx.com/post/generative-tech",
+  "fetched_at": "2026-05-06",
+  "published_at": "2022-10",
+  "kind": "html",
+  "license": "Public web; quote with attribution + link.",
+  "files": [
+    {
+      "path": "page.html",
+      "sha256": "a4e44af4dcd434f23a69459aa030bbf4775c1e4ab333a0e616c028530f1fa70f",
+      "bytes": 560955
+    }
+  ]
+}

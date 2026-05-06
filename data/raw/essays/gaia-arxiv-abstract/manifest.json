@@ -1,0 +1,20 @@
+{
+  "corpus": "essays",
+  "doc_id": "gaia-arxiv-abstract",
+  "title": "GAIA: a benchmark for General AI Assistants",
+  "author": "Mialon et al.",
+  "publisher": "arXiv (Meta AI / HuggingFace)",
+  "category": "benchmark",
+  "source_url": "https://arxiv.org/abs/2311.12983",
+  "fetched_at": "2026-05-06",
+  "published_at": "2023-11",
+  "kind": "html",
+  "license": "Public web; quote with attribution + link.",
+  "files": [
+    {
+      "path": "page.html",
+      "sha256": "196dcaf75c7299711277630fb8e84aa428543b5833c399384dad5e47434f7c5d",
+      "bytes": 45557
+    }
+  ]
+}

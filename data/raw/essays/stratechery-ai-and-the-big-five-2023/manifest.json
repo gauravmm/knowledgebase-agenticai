@@ -1,0 +1,20 @@
+{
+  "corpus": "essays",
+  "doc_id": "stratechery-ai-and-the-big-five-2023",
+  "title": "AI and the Big Five",
+  "author": "Ben Thompson",
+  "publisher": "Stratechery",
+  "category": "stratechery",
+  "source_url": "https://stratechery.com/2023/ai-and-the-big-five/",
+  "fetched_at": "2026-05-06",
+  "published_at": "2023-02",
+  "kind": "html",
+  "license": "Subscriber-archive (free Weekly Articles only); quote with attribution + link, do not redistribute the body text.",
+  "files": [
+    {
+      "path": "page.html",
+      "sha256": "7b29e28792c793631490f0364b4f558fe34d6a8856018dd1a55d098bfebd8dc3",
+      "bytes": 324437
+    }
+  ]
+}

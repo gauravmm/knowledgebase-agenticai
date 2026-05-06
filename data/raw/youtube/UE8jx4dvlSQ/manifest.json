@@ -1,0 +1,27 @@
+{
+  "corpus": "youtube",
+  "doc_id": "UE8jx4dvlSQ",
+  "title": "OpenClaw, Claude Code, and the Future of Software | Peter Yang on The a16z Show",
+  "channel": "a16z",
+  "channel_id": "UC9cn0TuPq4dnbTY-CBsm8XA",
+  "source_url": "https://youtu.be/UE8jx4dvlSQ",
+  "fetched_at": "2026-05-06",
+  "published_at": "2026-04-06",
+  "duration_seconds": 1784,
+  "subs_kind": "auto",
+  "subs_lang": "en-orig",
+  "topic_tag": "product",
+  "license": "YouTube ToS — educational use; transcript indexed for search and deep-link citation only.",
+  "files": [
+    {
+      "path": "subs.en-orig.vtt",
+      "sha256": "b6fee285e39e81cff84ad62c26b276d0c722e4a10d511a417fb2dd4849366705",
+      "bytes": 379769
+    },
+    {
+      "path": "info.json",
+      "sha256": "fd8efe980aa001ffe9bf7a53a197388bf462db49d062927f7731af2336febae4",
+      "bytes": 544700
+    }
+  ]
+}

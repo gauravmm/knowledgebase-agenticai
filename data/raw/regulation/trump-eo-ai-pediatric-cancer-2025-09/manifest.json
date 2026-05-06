@@ -1,0 +1,20 @@
+{
+  "corpus": "regulation",
+  "doc_id": "trump-eo-ai-pediatric-cancer-2025-09",
+  "title": "EO — Unlocking Cures for Pediatric Cancer with AI (Trump, Sep 2025)",
+  "author": "Executive Office of the President (Trump)",
+  "publisher": "The White House",
+  "category": "us_eo",
+  "format": "html-eo",
+  "source_url": "https://www.whitehouse.gov/presidential-actions/2025/09/unlocking-cures-for-pediatric-cancer-with-artificial-intelligence/",
+  "fetched_at": "2026-05-06",
+  "published_at": "2025-09",
+  "license": "Public domain (US Federal government publication).",
+  "files": [
+    {
+      "path": "page.html",
+      "sha256": "5f1083d66c4689626b10a49ed2da6eaab10c4813691e8f4ec3e8e7f13e411cd2",
+      "bytes": 287764
+    }
+  ]
+}

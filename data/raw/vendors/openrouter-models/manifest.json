@@ -1,0 +1,18 @@
+{
+  "corpus": "vendors",
+  "doc_id": "openrouter-models",
+  "title": "OpenRouter — Models Catalog",
+  "publisher": "OpenRouter",
+  "source_url": "https://openrouter.ai/models",
+  "fetch_url": "https://openrouter.ai/api/v1/models",
+  "fetched_at": "2026-05-06",
+  "license": "Public web; vendor-published reference. Quote with attribution; do not redistribute the page in bulk.",
+  "notes": "Per-model JSON: id, name, pricing (prompt/completion/image/request $/unit), context_length, architecture (modalities, tokenizer), top_provider, supported_parameters.",
+  "files": [
+    {
+      "path": "catalog.json",
+      "sha256": "19bac177c518239a0e1bea459e6e7ae38fb0258924c6f54e7e0091b9c11071d7",
+      "bytes": 437572
+    }
+  ]
+}

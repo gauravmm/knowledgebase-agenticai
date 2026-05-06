@@ -1,0 +1,20 @@
+{
+  "corpus": "essays",
+  "doc_id": "salesforce-agentforce-landing",
+  "title": "Salesforce Agentforce — The AI Agent Platform",
+  "author": "Salesforce",
+  "publisher": "Salesforce",
+  "category": "case_study",
+  "source_url": "https://www.salesforce.com/agentforce/",
+  "fetched_at": "2026-05-06",
+  "published_at": "2024-09",
+  "kind": "html",
+  "license": "Public web; quote with attribution + link.",
+  "files": [
+    {
+      "path": "page.html",
+      "sha256": "1971a7cd5e6193c6ef9bb77b3685f22230e3d3e53038416ef413531f1f55af5e",
+      "bytes": 611127
+    }
+  ]
+}

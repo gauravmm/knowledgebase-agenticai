@@ -1,0 +1,20 @@
+{
+  "corpus": "essays",
+  "doc_id": "claude-code-quickstart",
+  "title": "Claude Code — Quickstart",
+  "author": "Anthropic",
+  "publisher": "Anthropic",
+  "category": "agent_spec",
+  "source_url": "https://docs.claude.com/en/docs/claude-code/quickstart",
+  "fetched_at": "2026-05-06",
+  "published_at": "2025-02",
+  "kind": "markdown",
+  "license": "Public web; quote with attribution + link.",
+  "files": [
+    {
+      "path": "page.md",
+      "sha256": "a9d72ce928509a558ccfe7d7283f0d662119b56879c158058230395add05a585",
+      "bytes": 32775
+    }
+  ]
+}

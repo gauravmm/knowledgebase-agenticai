@@ -1,0 +1,27 @@
+{
+  "corpus": "youtube",
+  "doc_id": "bEHajYGdNtQ",
+  "title": "Taming Artificial Intelligence: Lessons for Sustainable AI  |  Aleya Farhoud, MBA ’27",
+  "channel": "Stanford Graduate School of Business",
+  "channel_id": "UCGwuxdEeCf0TIA2RbPOj-8g",
+  "source_url": "https://youtu.be/bEHajYGdNtQ",
+  "fetched_at": "2026-05-06",
+  "published_at": "2026-04-03",
+  "duration_seconds": 585,
+  "subs_kind": "manual",
+  "subs_lang": "en",
+  "topic_tag": "ai-strategy",
+  "license": "YouTube ToS — educational use; transcript indexed for search and deep-link citation only.",
+  "files": [
+    {
+      "path": "subs.en.vtt",
+      "sha256": "56ca0c6250b58b976d62a57af01e358df3e402ca51c829fb18823f6f2afc574b",
+      "bytes": 12334
+    },
+    {
+      "path": "info.json",
+      "sha256": "54d8e05a43ea9f19d428965979028f97e5637b0a5abfcd215447193784312ad4",
+      "bytes": 559602
+    }
+  ]
+}

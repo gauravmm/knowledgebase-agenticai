@@ -1,0 +1,27 @@
+{
+  "corpus": "youtube",
+  "doc_id": "bZhC35emqlY",
+  "title": "Stanford researchers and Air Force test pilots team up to study AI copilots",
+  "channel": "Stanford",
+  "channel_id": "UC-EnprmCZ3OXyAoG7vjVNCA",
+  "source_url": "https://youtu.be/bZhC35emqlY",
+  "fetched_at": "2026-05-06",
+  "published_at": "2026-01-13",
+  "duration_seconds": 196,
+  "subs_kind": "manual",
+  "subs_lang": "en-ehkg1hFWq8A",
+  "topic_tag": "product",
+  "license": "YouTube ToS — educational use; transcript indexed for search and deep-link citation only.",
+  "files": [
+    {
+      "path": "subs.en-ehkg1hFWq8A.vtt",
+      "sha256": "72171d1e8d50b7180d74df362e139bd88c69a8ab0449741cd2b3480ee6f119c9",
+      "bytes": 4837
+    },
+    {
+      "path": "info.json",
+      "sha256": "cec5e6d2788ed61198e98f527c12c6b6adaa06f8aa9eb286ee303249ba5e7fef",
+      "bytes": 527799
+    }
+  ]
+}

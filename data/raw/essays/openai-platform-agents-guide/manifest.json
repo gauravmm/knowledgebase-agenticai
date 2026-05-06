@@ -1,0 +1,20 @@
+{
+  "corpus": "essays",
+  "doc_id": "openai-platform-agents-guide",
+  "title": "OpenAI platform — Agents SDK guide",
+  "author": "OpenAI",
+  "publisher": "OpenAI",
+  "category": "agent_spec",
+  "source_url": "https://platform.openai.com/docs/guides/agents",
+  "fetched_at": "2026-05-06",
+  "published_at": "2025-03",
+  "kind": "markdown",
+  "license": "Public web; quote with attribution + link.",
+  "files": [
+    {
+      "path": "page.md",
+      "sha256": "fa83e520affc5681b6fa821790dba3239fb62f9f08bf8e34e65264e824171f68",
+      "bytes": 7423
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "corpus": "vendors",
+  "doc_id": "anthropic-pricing",
+  "title": "Claude API — Pricing",
+  "publisher": "Anthropic",
+  "source_url": "https://docs.anthropic.com/en/docs/about-claude/pricing",
+  "fetch_url": "https://docs.anthropic.com/en/docs/about-claude/pricing.md",
+  "fetched_at": "2026-05-06",
+  "license": "Public web; vendor-published reference. Quote with attribution; do not redistribute the page in bulk.",
+  "notes": "Markdown source for the docsite pricing page. Includes per-model base/cache/output rates, batch + prompt-caching discount mechanics, third-party platform pricing pointers.",
+  "files": [
+    {
+      "path": "page.md",
+      "sha256": "cf0d0e719e8e3b3e3e7472ff16cd471a104d22f2f5ba197cab40e9c281437e56",
+      "bytes": 23090
+    }
+  ]
+}

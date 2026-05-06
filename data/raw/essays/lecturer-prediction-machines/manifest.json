@@ -1,0 +1,20 @@
+{
+  "corpus": "essays",
+  "doc_id": "lecturer-prediction-machines",
+  "title": "Prediction Machines (book site)",
+  "author": "Ajay Agrawal, Joshua Gans, Avi Goldfarb",
+  "publisher": "predictionmachines.ai",
+  "category": "lecturer_reading_list",
+  "source_url": "https://www.predictionmachines.ai/",
+  "fetched_at": "2026-05-06",
+  "published_at": null,
+  "kind": "html",
+  "license": "Public web; quote with attribution + link.",
+  "files": [
+    {
+      "path": "page.html",
+      "sha256": "65ec060adc441c946dceab42173810af0f0d0fa71f6881e20eb60404f176f837",
+      "bytes": 72217
+    }
+  ]
+}

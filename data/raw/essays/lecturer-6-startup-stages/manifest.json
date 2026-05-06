@@ -1,0 +1,20 @@
+{
+  "corpus": "essays",
+  "doc_id": "lecturer-6-startup-stages",
+  "title": "The Six Startup Stages",
+  "author": null,
+  "publisher": "6startupstages.com",
+  "category": "lecturer_reading_list",
+  "source_url": "https://6startupstages.com/",
+  "fetched_at": "2026-05-06",
+  "published_at": null,
+  "kind": "html",
+  "license": "Public web; quote with attribution + link.",
+  "files": [
+    {
+      "path": "page.html",
+      "sha256": "44d2b9075da0396004e14ba69327b8e06b9ecdc668ee71f5a62c51d737fb99e6",
+      "bytes": 94764
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "corpus": "essays",
+  "doc_id": "sequoia-generative-ai-creative-new-world-2022",
+  "title": "Generative AI: A Creative New World",
+  "author": "Sonya Huang, Pat Grady",
+  "publisher": "Sequoia Capital",
+  "category": "vc",
+  "source_url": "https://www.sequoiacap.com/article/generative-ai-a-creative-new-world/",
+  "fetched_at": "2026-05-06",
+  "published_at": "2022-09",
+  "kind": "html",
+  "license": "Public web; quote with attribution + link.",
+  "files": [
+    {
+      "path": "page.html",
+      "sha256": "c49a549f10b4bbf6b392f1523377609dd815148bd7e5e03d281d368c9bc813b3",
+      "bytes": 99193
+    }
+  ]
+}

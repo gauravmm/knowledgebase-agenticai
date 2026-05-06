@@ -1,0 +1,20 @@
+{
+  "corpus": "essays",
+  "doc_id": "anthropic-economic-index-2025-09",
+  "title": "Anthropic Economic Index — September 2025 report",
+  "author": "Anthropic Economic Research",
+  "publisher": "Anthropic",
+  "category": "vendor_research",
+  "source_url": "https://www.anthropic.com/research/anthropic-economic-index-september-2025-report",
+  "fetched_at": "2026-05-06",
+  "published_at": "2025-09",
+  "kind": "html",
+  "license": "Public web; quote with attribution + link.",
+  "files": [
+    {
+      "path": "page.html",
+      "sha256": "a5569892c25d255df2b9efc439209e45d92df2a616bb9b16bf353bbd82c26989",
+      "bytes": 418364
+    }
+  ]
+}

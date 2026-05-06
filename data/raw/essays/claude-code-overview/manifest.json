@@ -1,0 +1,20 @@
+{
+  "corpus": "essays",
+  "doc_id": "claude-code-overview",
+  "title": "Claude Code — Overview",
+  "author": "Anthropic",
+  "publisher": "Anthropic",
+  "category": "agent_spec",
+  "source_url": "https://docs.claude.com/en/docs/claude-code/overview",
+  "fetched_at": "2026-05-06",
+  "published_at": "2025-02",
+  "kind": "markdown",
+  "license": "Public web; quote with attribution + link.",
+  "files": [
+    {
+      "path": "page.md",
+      "sha256": "97d01c25d5373c6ef7f5ccdbf3ad66f5093e53ad3dadf80f6ceb01df4522d67e",
+      "bytes": 40127
+    }
+  ]
+}

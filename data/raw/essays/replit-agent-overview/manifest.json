@@ -1,0 +1,20 @@
+{
+  "corpus": "essays",
+  "doc_id": "replit-agent-overview",
+  "title": "Replit Agent — Overview",
+  "author": "Replit",
+  "publisher": "Replit",
+  "category": "agent_spec",
+  "source_url": "https://docs.replit.com/replitai/agent",
+  "fetched_at": "2026-05-06",
+  "published_at": "2024-09",
+  "kind": "markdown",
+  "license": "Public web; quote with attribution + link.",
+  "files": [
+    {
+      "path": "page.md",
+      "sha256": "77470aa359642d55383402d71e1c6b6002bcc6b53abbee1c55ed6d9e4964a79f",
+      "bytes": 72924
+    }
+  ]
+}

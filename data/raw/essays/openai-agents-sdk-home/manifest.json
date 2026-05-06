@@ -1,0 +1,20 @@
+{
+  "corpus": "essays",
+  "doc_id": "openai-agents-sdk-home",
+  "title": "OpenAI Agents SDK — Documentation home",
+  "author": "OpenAI",
+  "publisher": "OpenAI",
+  "category": "agent_spec",
+  "source_url": "https://openai.github.io/openai-agents-python/",
+  "fetched_at": "2026-05-06",
+  "published_at": "2025-03",
+  "kind": "html",
+  "license": "Public web; quote with attribution + link.",
+  "files": [
+    {
+      "path": "page.html",
+      "sha256": "2543fa0a691f65dd3521bd8b3e9a269ab15a46618756b213a6d0eb72bba0bc09",
+      "bytes": 72086
+    }
+  ]
+}

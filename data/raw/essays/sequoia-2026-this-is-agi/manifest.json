@@ -1,0 +1,20 @@
+{
+  "corpus": "essays",
+  "doc_id": "sequoia-2026-this-is-agi",
+  "title": "2026: This Is AGI",
+  "author": "Pat Grady, Sonya Huang",
+  "publisher": "Sequoia Capital",
+  "category": "vc",
+  "source_url": "https://www.sequoiacap.com/article/2026-this-is-agi/",
+  "fetched_at": "2026-05-06",
+  "published_at": "2026-01",
+  "kind": "html",
+  "license": "Public web; quote with attribution + link.",
+  "files": [
+    {
+      "path": "page.html",
+      "sha256": "d364d6d54615149d7e0ffa46f0dea905e5d9de495d711d08540545d7590869b2",
+      "bytes": 75804
+    }
+  ]
+}

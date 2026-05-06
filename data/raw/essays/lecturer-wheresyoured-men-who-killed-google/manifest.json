@@ -1,0 +1,20 @@
+{
+  "corpus": "essays",
+  "doc_id": "lecturer-wheresyoured-men-who-killed-google",
+  "title": "The Men Who Killed Google",
+  "author": "Edward Zitron",
+  "publisher": "Where's Your Ed At",
+  "category": "lecturer_reading_list",
+  "source_url": "https://www.wheresyoured.at/the-men-who-killed-google/",
+  "fetched_at": "2026-05-06",
+  "published_at": null,
+  "kind": "html",
+  "license": "Public web; quote with attribution + link.",
+  "files": [
+    {
+      "path": "page.html",
+      "sha256": "2b55298585208b9dc33c7ccceafa12b1a97174b126a348fda8b9054642312666",
+      "bytes": 63652
+    }
+  ]
+}

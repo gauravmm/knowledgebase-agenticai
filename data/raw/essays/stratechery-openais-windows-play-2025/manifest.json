@@ -1,0 +1,20 @@
+{
+  "corpus": "essays",
+  "doc_id": "stratechery-openais-windows-play-2025",
+  "title": "OpenAI's Windows Play",
+  "author": "Ben Thompson",
+  "publisher": "Stratechery",
+  "category": "stratechery",
+  "source_url": "https://stratechery.com/2025/openais-windows-play/",
+  "fetched_at": "2026-05-06",
+  "published_at": "2025-10",
+  "kind": "html",
+  "license": "Subscriber-archive (free Weekly Articles only); quote with attribution + link, do not redistribute the body text.",
+  "files": [
+    {
+      "path": "page.html",
+      "sha256": "f7505ae2a67dbc57ceb33aab88198d10f85cf0d2aabf4f51db90d1136f6b4b3a",
+      "bytes": 308456
+    }
+  ]
+}

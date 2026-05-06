@@ -1,0 +1,20 @@
+{
+  "corpus": "essays",
+  "doc_id": "swe-bench-readme",
+  "title": "SWE-bench — Can language models resolve real-world GitHub issues?",
+  "author": "Princeton NLP / SWE-bench team",
+  "publisher": "SWE-bench",
+  "category": "benchmark",
+  "source_url": "https://www.swebench.com/",
+  "fetched_at": "2026-05-06",
+  "published_at": "2024-01",
+  "kind": "markdown",
+  "license": "Public web; quote with attribution + link.",
+  "files": [
+    {
+      "path": "page.md",
+      "sha256": "f4019976fedbe3027d8a73254773f8ad279841d4839cec5fbc95bebc380df477",
+      "bytes": 11825
+    }
+  ]
+}

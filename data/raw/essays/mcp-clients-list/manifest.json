@@ -1,0 +1,20 @@
+{
+  "corpus": "essays",
+  "doc_id": "mcp-clients-list",
+  "title": "Model Context Protocol — Example Clients",
+  "author": "MCP project",
+  "publisher": "Model Context Protocol",
+  "category": "agent_spec",
+  "source_url": "https://modelcontextprotocol.io/clients",
+  "fetched_at": "2026-05-06",
+  "published_at": "2024-11",
+  "kind": "markdown",
+  "license": "Public web; quote with attribution + link.",
+  "files": [
+    {
+      "path": "page.md",
+      "sha256": "57ee614e084c53ed8fbce887a4d09bc2d167f114508998e5caeb964528e5107f",
+      "bytes": 96778
+    }
+  ]
+}

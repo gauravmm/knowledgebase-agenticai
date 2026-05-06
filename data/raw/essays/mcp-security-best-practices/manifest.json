@@ -1,0 +1,20 @@
+{
+  "corpus": "essays",
+  "doc_id": "mcp-security-best-practices",
+  "title": "Model Context Protocol — Security Best Practices",
+  "author": "MCP project",
+  "publisher": "Model Context Protocol",
+  "category": "agent_spec",
+  "source_url": "https://modelcontextprotocol.io/docs/tutorials/security/security_best_practices",
+  "fetched_at": "2026-05-06",
+  "published_at": "2024-11",
+  "kind": "markdown",
+  "license": "Public web; quote with attribution + link.",
+  "files": [
+    {
+      "path": "page.md",
+      "sha256": "dc9da5e4171385ca2671f1bf7e24bff7ad135f2d4bbab072ac32ac6651f5d8bf",
+      "bytes": 29757
+    }
+  ]
+}

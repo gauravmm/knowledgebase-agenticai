@@ -1,0 +1,20 @@
+{
+  "corpus": "essays",
+  "doc_id": "asianometry-600b-ai-chip-giant-2024",
+  "title": "The $600 Billion AI Chip Giant",
+  "author": "Jon Y",
+  "publisher": "Asianometry",
+  "category": "vc",
+  "source_url": "https://www.asianometry.com/p/the-600-billion-ai-chip-giant",
+  "fetched_at": "2026-05-06",
+  "published_at": "2024-08",
+  "kind": "html",
+  "license": "Public web; quote with attribution + link.",
+  "files": [
+    {
+      "path": "page.html",
+      "sha256": "95be219ffba54e4b33fc3826d1d42fa2ec99b2f43542324547bf74a24159895a",
+      "bytes": 181060
+    }
+  ]
+}

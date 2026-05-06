@@ -1,0 +1,20 @@
+{
+  "corpus": "essays",
+  "doc_id": "cursor-series-c-announcement",
+  "title": "Cursor — Series C and Scale",
+  "author": "Cursor / Anysphere",
+  "publisher": "Cursor",
+  "category": "case_study",
+  "source_url": "https://cursor.com/blog/series-c",
+  "fetched_at": "2026-05-06",
+  "published_at": "2025-06",
+  "kind": "html",
+  "license": "Public web; quote with attribution + link.",
+  "files": [
+    {
+      "path": "page.html",
+      "sha256": "57553a7951e87ab5491d3f50da6e68975ec0c54fcb38478e5ef7340a7eca8b9c",
+      "bytes": 137655
+    }
+  ]
+}

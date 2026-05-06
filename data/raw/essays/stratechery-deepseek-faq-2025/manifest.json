@@ -1,0 +1,20 @@
+{
+  "corpus": "essays",
+  "doc_id": "stratechery-deepseek-faq-2025",
+  "title": "DeepSeek FAQ",
+  "author": "Ben Thompson",
+  "publisher": "Stratechery",
+  "category": "stratechery",
+  "source_url": "https://stratechery.com/2025/deepseek-faq/",
+  "fetched_at": "2026-05-06",
+  "published_at": "2025-01",
+  "kind": "html",
+  "license": "Subscriber-archive (free Weekly Articles only); quote with attribution + link, do not redistribute the body text.",
+  "files": [
+    {
+      "path": "page.html",
+      "sha256": "b747681f05b6d53a3a92a89c72a3fb83f0cf9af04290ba198f8ce2341d16e29f",
+      "bytes": 334219
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "corpus": "essays",
+  "doc_id": "openai-platform-function-calling",
+  "title": "OpenAI platform — Function calling",
+  "author": "OpenAI",
+  "publisher": "OpenAI",
+  "category": "agent_spec",
+  "source_url": "https://platform.openai.com/docs/guides/function-calling",
+  "fetched_at": "2026-05-06",
+  "published_at": "2024-11",
+  "kind": "markdown",
+  "license": "Public web; quote with attribution + link.",
+  "files": [
+    {
+      "path": "page.md",
+      "sha256": "4f993cc114462716123bc012962135be8519846c11decfd0ceef93f54126b6c5",
+      "bytes": 29345
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "corpus": "consulting",
+  "doc_id": "ben-evans-ai-eats-the-world-2025-autumn",
+  "title": "AI eats the world (Autumn 2025)",
+  "publisher": "Benedict Evans",
+  "source_url": "https://www.ben-evans.com/s/2025-Autumn-AI.pdf",
+  "fetched_at": "2026-05-06",
+  "published_at": "2025-11",
+  "license": "Public-web slide deck; quote with attribution + link, do not redistribute the PDF itself.",
+  "files": [
+    {
+      "path": "report.pdf",
+      "sha256": "078e1552004feee5a0a76c565dad096fc7f5483b63be1c923f4d3b60445ab997",
+      "bytes": 19635467,
+      "pages": 90
+    }
+  ]
+}

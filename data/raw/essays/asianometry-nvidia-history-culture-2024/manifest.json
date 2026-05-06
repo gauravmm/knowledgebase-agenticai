@@ -1,0 +1,20 @@
+{
+  "corpus": "essays",
+  "doc_id": "asianometry-nvidia-history-culture-2024",
+  "title": "Nvidia's Unique History and Culture",
+  "author": "Jon Y",
+  "publisher": "Asianometry",
+  "category": "vc",
+  "source_url": "https://www.asianometry.com/p/nvidias-unique-history-and-culture",
+  "fetched_at": "2026-05-06",
+  "published_at": "2024-12",
+  "kind": "html",
+  "license": "Public web; quote with attribution + link.",
+  "files": [
+    {
+      "path": "page.html",
+      "sha256": "e4eb9e4ae6be0317432190676b8209e0c7161050c3a258dcf7f6a4b6a824a539",
+      "bytes": 201722
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "corpus": "essays",
+  "doc_id": "mcp-intro",
+  "title": "Model Context Protocol — What is the Model Context Protocol?",
+  "author": "MCP project",
+  "publisher": "Model Context Protocol",
+  "category": "agent_spec",
+  "source_url": "https://modelcontextprotocol.io/docs/getting-started/intro",
+  "fetched_at": "2026-05-06",
+  "published_at": "2024-11",
+  "kind": "markdown",
+  "license": "Public web; quote with attribution + link.",
+  "files": [
+    {
+      "path": "page.md",
+      "sha256": "344c4cfc8dae52a095b8b31e7da048e683ed8849749ae7b3b479f828d0ad8203",
+      "bytes": 3229
+    }
+  ]
+}

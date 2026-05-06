@@ -1,0 +1,27 @@
+{
+  "corpus": "youtube",
+  "doc_id": "3x0jhpEj_6o",
+  "title": "How OpenAI Builds for 800 Million Weekly Users: Model Specialization and Fine-Tuning",
+  "channel": "a16z",
+  "channel_id": "UC9cn0TuPq4dnbTY-CBsm8XA",
+  "source_url": "https://youtu.be/3x0jhpEj_6o",
+  "fetched_at": "2026-05-06",
+  "published_at": "2025-11-28",
+  "duration_seconds": 3202,
+  "subs_kind": "auto",
+  "subs_lang": "en-orig",
+  "topic_tag": "product",
+  "license": "YouTube ToS — educational use; transcript indexed for search and deep-link citation only.",
+  "files": [
+    {
+      "path": "subs.en-orig.vtt",
+      "sha256": "441f6646e1efd6780e014c663daed1e990cc214c5f271bc443eda253043b4233",
+      "bytes": 652897
+    },
+    {
+      "path": "info.json",
+      "sha256": "81f3bf260973aa2cb0051b347e32f0b8317376248e461f33fecac00759e04f74",
+      "bytes": 563533
+    }
+  ]
+}

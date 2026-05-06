@@ -1,0 +1,27 @@
+{
+  "corpus": "youtube",
+  "doc_id": "UbiLWoIYoxk",
+  "title": "Stanford Leadership Forum 2026: Rewiring the Workforce in the Age of AI",
+  "channel": "Stanford Graduate School of Business",
+  "channel_id": "UCGwuxdEeCf0TIA2RbPOj-8g",
+  "source_url": "https://youtu.be/UbiLWoIYoxk",
+  "fetched_at": "2026-05-06",
+  "published_at": "2026-05-02",
+  "duration_seconds": 3567,
+  "subs_kind": "manual",
+  "subs_lang": "en",
+  "topic_tag": "ai-strategy",
+  "license": "YouTube ToS — educational use; transcript indexed for search and deep-link citation only.",
+  "files": [
+    {
+      "path": "subs.en.vtt",
+      "sha256": "af1b0161296f7814909700cf54733696de79447b199698401cb472159e72fe35",
+      "bytes": 97801
+    },
+    {
+      "path": "info.json",
+      "sha256": "8f344ff1ded96cb22ada39599c80cb011ef5640f797fc043c9b866b84b59e467",
+      "bytes": 574534
+    }
+  ]
+}

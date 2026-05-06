@@ -1,0 +1,20 @@
+{
+  "corpus": "essays",
+  "doc_id": "mcp-client-concepts",
+  "title": "Model Context Protocol — Understanding MCP clients",
+  "author": "MCP project",
+  "publisher": "Model Context Protocol",
+  "category": "agent_spec",
+  "source_url": "https://modelcontextprotocol.io/docs/learn/client-concepts",
+  "fetched_at": "2026-05-06",
+  "published_at": "2024-11",
+  "kind": "markdown",
+  "license": "Public web; quote with attribution + link.",
+  "files": [
+    {
+      "path": "page.md",
+      "sha256": "82525f1c3c817ae623a42ee486c95b3d9396c69782df4579e4140b0e53a927b3",
+      "bytes": 14544
+    }
+  ]
+}

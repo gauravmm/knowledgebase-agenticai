@@ -1,0 +1,24 @@
+{
+  "corpus": "epoch_models",
+  "doc_id": "epoch_notable_models",
+  "title": "Epoch AI — Notable AI Models database",
+  "publisher": "Epoch AI",
+  "source_url": "https://epoch.ai/data/notable_ai_models.csv",
+  "landing_url": "https://epoch.ai/data/ai-models",
+  "documentation_url": "https://epoch.ai/data/ai-models-documentation",
+  "fetched_at": "2026-05-06",
+  "license": "CC BY 4.0",
+  "files": [
+    {
+      "path": "notable_ai_models.csv",
+      "sha256": "41a2fd7aeb77900ec81c79892d94deaa023aa033c3395b84c09a42a4bae4470d",
+      "bytes": 2168749
+    },
+    {
+      "path": "documentation.html",
+      "sha256": "62bda2d50a90a4ee81a4442f9b336706ee997a4fa3414f2116eb09b8fb49ea66",
+      "bytes": 84727
+    }
+  ],
+  "notes": "Curated frontier-model database with training compute, parameters, dataset size, training cost. The 'notable' subset is the canonical Epoch citation. Documentation page is a Next.js shell; only the Overview tab is available in static HTML."
+}
